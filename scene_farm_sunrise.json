@@ -1,0 +1,16 @@
+{
+  "seed": 2026,
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "duration": 6.0,
+  "camera": {"move_forward": 0.02},
+  "actors": [
+    {"name": "Farmer", "color": [160, 110, 60], "motion": [0.02, 0.0], "radius": 32},
+    {"name": "Bird1", "color": [200, 200, 200], "motion": [0.25, 0.05], "radius": 8},
+    {"name": "Bird2", "color": [200, 200, 200], "motion": [0.28, 0.04], "radius": 6}
+  ],
+  "subtitles": [
+    {"start_s": 0.0, "end_s": 6.0, "text": "A farmer walking through a field at sunrise. Camera slowly moves forward. Birds flying in the background."}
+  ]
+}
